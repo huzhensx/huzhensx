@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" fill="none" role="img" aria-label="Technical stack: Python desktop tooling, LLM API infrastructure, Windows desktop and GitHub automation">
+  <defs><style>
+  .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+</style></defs>
+  <rect x="1" y="1" width="214" height="154" rx="14" fill="#12161E" stroke="#262D3A" stroke-width="1" />
+  <rect x="19" y="16" width="24" height="2.5" rx="1.25" fill="#F0A83C" />
+  <text x="19" y="37" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#F0A83C">01 / LANGUAGES</text>
+  <line x1="19" y1="49" x2="197" y2="49" stroke="#212838" stroke-width="1" />
+  <rect x="19" y="65.5" width="4" height="4" rx="1" fill="#F0A83C" opacity="0.85" />
+  <text x="31" y="72.0" class="sans" font-size="12" fill="#F0F3F8">Python 3.13</text>
+  <rect x="19" y="87.5" width="4" height="4" rx="1" fill="#F0A83C" opacity="0.85" />
+  <text x="31" y="94.0" class="sans" font-size="12" fill="#F0F3F8">桌面工具</text>
+  <rect x="19" y="109.5" width="4" height="4" rx="1" fill="#F0A83C" opacity="0.85" />
+  <text x="31" y="116.0" class="sans" font-size="12" fill="#F0F3F8">自动化脚本</text>
+  <rect x="19" y="131.5" width="4" height="4" rx="1" fill="#F0A83C" opacity="0.85" />
+  <text x="31" y="138.0" class="sans" font-size="12" fill="#F0F3F8">开源项目</text>
+  <rect x="229" y="1" width="214" height="154" rx="14" fill="#12161E" stroke="#262D3A" stroke-width="1" />
+  <rect x="247" y="16" width="24" height="2.5" rx="1.25" fill="#58A6FF" />
+  <text x="247" y="37" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#58A6FF">02 / AI INFRA</text>
+  <line x1="247" y1="49" x2="425" y2="49" stroke="#212838" stroke-width="1" />
+  <rect x="247" y="65.5" width="4" height="4" rx="1" fill="#58A6FF" opacity="0.85" />
+  <text x="259" y="72.0" class="sans" font-size="12" fill="#F0F3F8">OpenAI 兼容 API</text>
+  <rect x="247" y="87.5" width="4" height="4" rx="1" fill="#58A6FF" opacity="0.85" />
+  <text x="259" y="94.0" class="sans" font-size="12" fill="#F0F3F8">LLM 额度聚合</text>
+  <rect x="247" y="109.5" width="4" height="4" rx="1" fill="#58A6FF" opacity="0.85" />
+  <text x="259" y="116.0" class="sans" font-size="12" fill="#F0F3F8">多供应商路由</text>
+  <rect x="247" y="131.5" width="4" height="4" rx="1" fill="#58A6FF" opacity="0.85" />
+  <text x="259" y="138.0" class="sans" font-size="12" fill="#F0F3F8">API Key 管理</text>
+  <rect x="457" y="1" width="214" height="154" rx="14" fill="#12161E" stroke="#262D3A" stroke-width="1" />
+  <rect x="475" y="16" width="24" height="2.5" rx="1.25" fill="#F05138" />
+  <text x="475" y="37" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#F05138">03 / DESKTOP</text>
+  <line x1="475" y1="49" x2="653" y2="49" stroke="#212838" stroke-width="1" />
+  <rect x="475" y="65.5" width="4" height="4" rx="1" fill="#F05138" opacity="0.85" />
+  <text x="487" y="72.0" class="sans" font-size="12" fill="#F0F3F8">pywebview</text>
+  <rect x="475" y="87.5" width="4" height="4" rx="1" fill="#F05138" opacity="0.85" />
+  <text x="487" y="94.0" class="sans" font-size="12" fill="#F0F3F8">Windows 桌面端</text>
+  <rect x="475" y="109.5" width="4" height="4" rx="1" fill="#F05138" opacity="0.85" />
+  <text x="487" y="116.0" class="sans" font-size="12" fill="#F0F3F8">单文件 exe</text>
+  <rect x="475" y="131.5" width="4" height="4" rx="1" fill="#F05138" opacity="0.85" />
+  <text x="487" y="138.0" class="sans" font-size="12" fill="#F0F3F8">免安装</text>
+  <rect x="685" y="1" width="214" height="154" rx="14" fill="#12161E" stroke="#262D3A" stroke-width="1" />
+  <rect x="703" y="16" width="24" height="2.5" rx="1.25" fill="#3FB950" />
+  <text x="703" y="37" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#3FB950">04 / AUTOMATION</text>
+  <line x1="703" y1="49" x2="881" y2="49" stroke="#212838" stroke-width="1" />
+  <rect x="703" y="65.5" width="4" height="4" rx="1" fill="#3FB950" opacity="0.85" />
+  <text x="715" y="72.0" class="sans" font-size="12" fill="#F0F3F8">GitHub REST API</text>
+  <rect x="703" y="87.5" width="4" height="4" rx="1" fill="#3FB950" opacity="0.85" />
+  <text x="715" y="94.0" class="sans" font-size="12" fill="#F0F3F8">Release 监控</text>
+  <rect x="703" y="109.5" width="4" height="4" rx="1" fill="#3FB950" opacity="0.85" />
+  <text x="715" y="116.0" class="sans" font-size="12" fill="#F0F3F8">Server酱 推送</text>
+  <rect x="703" y="131.5" width="4" height="4" rx="1" fill="#3FB950" opacity="0.85" />
+  <text x="715" y="138.0" class="sans" font-size="12" fill="#F0F3F8">定时轮询</text>
+</svg>

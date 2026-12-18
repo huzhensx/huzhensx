@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="292" viewBox="0 0 900 292" fill="none" role="img" aria-label="Huker (@huzhensx) — Building LLM API routers, Windows desktop utilities, and open-source tools for local AI workflows">
+  <defs>
+    <pattern id="dot-grid-dark" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#8B949E" opacity="0.11" />
+    </pattern>
+    <radialGradient id="amber-glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(500 32) rotate(138) scale(310 210)">
+      <stop offset="0%" stop-color="#F0A83C" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#F0A83C" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="sky-glow-dark" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(880 185) rotate(145) scale(180 110)">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#58A6FF" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-left-dark"><rect x="1" y="1" width="566" height="290" rx="16" /></clipPath>
+    <clipPath id="clip-br-dark"><rect x="581" y="175" width="318" height="116" rx="16" /></clipPath>
+    <style>
+  .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+@keyframes pulseRing {
+      0%, 100% { opacity: 0.55; transform: scale(1); }
+      50% { opacity: 0.12; transform: scale(1.45); }
+    }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: pulseRing 2.8s ease-in-out infinite; }
+</style>
+  </defs>
+
+  <!-- CELL A: Primary Identity Bento Card -->
+  <g clip-path="url(#clip-left-dark)">
+    <rect x="1" y="1" width="566" height="290" rx="16" fill="#12161E" />
+    <rect x="1" y="1" width="566" height="290" fill="url(#dot-grid-dark)" />
+    <rect x="1" y="1" width="566" height="290" fill="url(#amber-glow-dark)" />
+  </g>
+  <rect x="1" y="1" width="566" height="290" rx="16" stroke="#262D3A" stroke-width="1" />
+
+  <circle cx="28" cy="27" r="6.5" fill="#3FB950" opacity="0.22" class="pulse-ring" />
+  <circle cx="28" cy="27" r="3.5" fill="#3FB950" />
+  <text x="42" y="31" class="mono" font-size="11.5" fill="#6E7888">huker@win ~ % whoami</text>
+  <text x="543" y="31" text-anchor="end" class="mono" font-size="10.5" letter-spacing="0.8" fill="#6E7888">UTC+8 · EST. 2014</text>
+  <line x1="24" y1="47" x2="544" y2="47" stroke="#212838" stroke-width="1" />
+
+  <!-- Bento motif -->
+  <g transform="translate(466, 68)" opacity="0.88">
+    <rect x="0" y="0" width="76" height="44" rx="8" fill="#161C27" stroke="#262D3A" stroke-width="1" />
+    <rect x="10" y="10" width="16" height="10" rx="2.5" fill="#F0A83C" opacity="0.88" />
+    <rect x="30" y="10" width="36" height="4" rx="2" fill="#6E7888" opacity="0.45" />
+    <rect x="30" y="17" width="24" height="3" rx="1.5" fill="#6E7888" opacity="0.28" />
+    <rect x="10" y="25" width="28" height="9" rx="2.5" fill="#58A6FF" opacity="0.22" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="0.8" />
+    <rect x="42" y="25" width="24" height="9" rx="2.5" fill="#3FB950" opacity="0.20" stroke="#3FB950" stroke-opacity="0.55" stroke-width="0.8" />
+  </g>
+
+  <text x="24" y="104" class="sans" font-size="42" font-weight="750" letter-spacing="-1.2" fill="#F0F3F8">Huker</text>
+  <text x="142" y="102" class="mono" font-size="18" font-weight="500" fill="#F0A83C">@huzhensx</text>
+
+  <text x="24" y="142" class="sans" font-size="15.5" font-weight="500" fill="#F0F3F8">Building LLM API routers, Windows desktop utilities,</text>
+  <text x="24" y="165" class="sans" font-size="15.5" font-weight="500" fill="#F0F3F8">and open-source tools that make local AI work.</text>
+
+  <rect x="24" y="191" width="2.5" height="20" rx="1.25" fill="#F0A83C" />
+  <text x="36" y="205" class="sans" font-size="12.5" fill="#9BA5B4">One developer + AI workflows, shipping tools that make local AI usable.</text>
+
+  <g transform="translate(24, 238)">
+    <rect x="0" y="0" width="152" height="28" rx="14" fill="#1A2130" stroke="#2B3548" stroke-width="1" />
+    <circle cx="15" cy="14" r="3.5" fill="#F0A83C" />
+    <text x="26" y="18" class="mono" font-size="11" font-weight="500" fill="#F0F3F8">Python · Desktop</text>
+
+    <rect x="162" y="0" width="150" height="28" rx="14" fill="#1A2130" stroke="#2B3548" stroke-width="1" />
+    <circle cx="177" cy="14" r="3.5" fill="#58A6FF" />
+    <text x="188" y="18" class="mono" font-size="11" font-weight="500" fill="#F0F3F8">LLM API Routing</text>
+
+    <rect x="322" y="0" width="162" height="28" rx="14" fill="#1A2130" stroke="#2B3548" stroke-width="1" />
+    <circle cx="337" cy="14" r="3.5" fill="#3FB950" />
+    <text x="348" y="18" class="mono" font-size="11" font-weight="500" fill="#F0F3F8">GitHub Automation</text>
+  </g>
+
+  <!-- CELL B: Top-Right Current Focus -->
+  <rect x="581" y="1" width="318" height="160" rx="16" fill="#12161E" stroke="#262D3A" stroke-width="1" />
+  <text x="603" y="30" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#F0A83C">NOW // CURRENT FOCUS</text>
+  <g transform="translate(866, 20)" stroke="#6E7888" stroke-width="1.2" opacity="0.8">
+    <circle cx="6" cy="6" r="4.5" />
+    <line x1="6" y1="0" x2="6" y2="2.5" />
+    <line x1="6" y1="9.5" x2="6" y2="12" />
+    <line x1="0" y1="6" x2="2.5" y2="6" />
+    <line x1="9.5" y1="6" x2="12" y2="6" />
+  </g>
+  <line x1="603" y1="44" x2="877" y2="44" stroke="#212838" stroke-width="1" />
+
+  <text x="603" y="67" class="mono" font-size="12" fill="#F0A83C">▸</text>
+  <text x="617" y="67" class="sans" font-size="12.5" fill="#F0F3F8">API-N1-Router — LLM quota router</text>
+  <text x="603" y="90" class="mono" font-size="12" fill="#F0A83C">▸</text>
+  <text x="617" y="90" class="sans" font-size="12.5" fill="#F0F3F8">APIKey-Manager — desktop key vault</text>
+  <text x="603" y="113" class="mono" font-size="12" fill="#F0A83C">▸</text>
+  <text x="617" y="113" class="sans" font-size="12.5" fill="#F0F3F8">repo-update-monitoring — WeChat alerts</text>
+
+  <line x1="603" y1="131" x2="877" y2="131" stroke="#212838" stroke-width="1" />
+  <circle cx="608" cy="146" r="2.8" fill="#3FB950" />
+  <text x="618" y="149.5" class="mono" font-size="10" letter-spacing="0.8" fill="#6E7888">SHIPPING · LOCAL-FIRST · OPEN SOURCE</text>
+
+  <!-- CELL C: Bottom-Right Signal -->
+  <g clip-path="url(#clip-br-dark)">
+    <rect x="581" y="175" width="318" height="116" rx="16" fill="#12161E" />
+    <rect x="581" y="175" width="318" height="116" fill="url(#sky-glow-dark)" />
+  </g>
+  <rect x="581" y="175" width="318" height="116" rx="16" stroke="#262D3A" stroke-width="1" />
+  <text x="603" y="201" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#58A6FF">BIO // SIGNAL</text>
+  <g transform="translate(853, 191)">
+    <rect x="0" y="6" width="2.5" height="6" rx="1.25" fill="#6E7888" opacity="0.5" />
+    <rect x="5" y="2" width="2.5" height="10" rx="1.25" fill="#58A6FF" opacity="0.8" />
+    <rect x="10" y="4" width="2.5" height="8" rx="1.25" fill="#F0A83C" />
+    <rect x="15" y="0" width="2.5" height="12" rx="1.25" fill="#58A6FF" />
+    <rect x="20" y="5" width="2.5" height="7" rx="1.25" fill="#6E7888" opacity="0.5" />
+  </g>
+  <line x1="603" y1="213" x2="877" y2="213" stroke="#212838" stroke-width="1" />
+
+  <text x="603" y="233" class="mono" font-size="11" fill="#6E7888">BASE</text>
+  <text x="877" y="233" text-anchor="end" class="mono" font-size="11.5" fill="#F0F3F8">华夏, CN</text>
+  <text x="603" y="254" class="mono" font-size="11" fill="#6E7888">FOCUS</text>
+  <text x="877" y="254" text-anchor="end" class="mono" font-size="11.5" fill="#F0F3F8">OpenAI-compatible LLM routing</text>
+  <text x="603" y="275" class="mono" font-size="11" fill="#6E7888">STACK</text>
+  <text x="877" y="275" text-anchor="end" class="mono" font-size="11.5" fill="#F0F3F8">Python · pywebview · GitHub API</text>
+</svg>

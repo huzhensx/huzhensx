@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="202" viewBox="0 0 900 202" fill="none" role="img" aria-label="GitHub Telemetry: 40 contributions, 27 commits, 5 public repos, 6 stars, Python 100%">
+  <defs>
+    <radialGradient id="tel-amber-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(430 16) rotate(145) scale(190 110)">
+      <stop offset="0%" stop-color="#C67A12" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#C67A12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="tel-sky-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(875 18) rotate(145) scale(190 110)">
+      <stop offset="0%" stop-color="#1F6FEB" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#1F6FEB" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-tel-l-light"><rect x="1" y="1" width="456" height="200" rx="14" /></clipPath>
+    <clipPath id="clip-tel-r-light"><rect x="471" y="1" width="428" height="200" rx="14" /></clipPath>
+    <style>
+  .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+</style>
+  </defs>
+
+  <!-- LEFT CARD: Activity -->
+  <g clip-path="url(#clip-tel-l-light)">
+    <rect x="1" y="1" width="456" height="200" rx="14" fill="#FAF9F5" />
+    <rect x="1" y="1" width="456" height="200" fill="url(#tel-amber-light)" />
+  </g>
+  <rect x="1" y="1" width="456" height="200" rx="14" stroke="#E2DFD7" stroke-width="1" />
+    <text x="22" y="29" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#C67A12">ACTIVITY // LAST 12M</text>
+  <text x="435" y="29" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#1A1A18">40 <tspan font-weight="400" fill="#8A877D">CONTRIBUTIONS</tspan></text>
+  <line x1="22" y1="41" x2="435" y2="41" stroke="#E8E5DC" stroke-width="1" />
+  <rect x="22" y="53" width="97" height="52" rx="9" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="1" />
+  <text x="34" y="77" class="mono" font-size="18.5" font-weight="700" fill="#1A1A18">27</text>
+  <text x="34" y="95" class="mono" font-size="8.5" letter-spacing="0.6" fill="#8A877D">COMMITS · 1Y</text>
+  <rect x="127" y="53" width="97" height="52" rx="9" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="1" />
+  <text x="139" y="77" class="mono" font-size="18.5" font-weight="700" fill="#1A1A18">0</text>
+  <text x="139" y="95" class="mono" font-size="8.5" letter-spacing="0.6" fill="#8A877D">PULL REQUESTS</text>
+  <rect x="232" y="53" width="97" height="52" rx="9" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="1" />
+  <text x="244" y="77" class="mono" font-size="18.5" font-weight="700" fill="#1A1A18">5</text>
+  <text x="244" y="95" class="mono" font-size="8.5" letter-spacing="0.6" fill="#8A877D">PUBLIC REPOS</text>
+  <rect x="337" y="53" width="97" height="52" rx="9" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="1" />
+  <text x="349" y="77" class="mono" font-size="18.5" font-weight="700" fill="#1A1A18">6</text>
+  <text x="349" y="95" class="mono" font-size="8.5" letter-spacing="0.6" fill="#8A877D">STARS EARNED</text>
+  <text x="22" y="125" class="mono" font-size="9" letter-spacing="0.8" fill="#8A877D">MONTHLY CADENCE</text>
+  <text x="435" y="125" text-anchor="end" class="mono" font-size="9" letter-spacing="0.6" fill="#C67A12">PEAK · 16 IN AUG 2026</text>
+  <rect x="22.0" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="34.0" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">JAN</text>
+  <rect x="57.4" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="69.4" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">FEB</text>
+  <rect x="92.7" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="104.7" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">MAR</text>
+  <rect x="128.1" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="140.1" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">APR</text>
+  <rect x="163.4" y="166.5" width="24" height="4.5" rx="3.5" fill="#C67A12" opacity="0.62" />
+  <text x="175.4" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">MAY</text>
+  <rect x="198.8" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="210.8" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">JUN</text>
+  <rect x="234.2" y="167.0" width="24" height="4.0" rx="3.5" fill="#E4E1D8" opacity="1" />
+  <text x="246.2" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">JUL</text>
+  <rect x="269.5" y="135.0" width="24" height="36.0" rx="3.5" fill="#C67A12" opacity="1" />
+  <text x="281.5" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">AUG</text>
+  <rect x="304.9" y="137.2" width="24" height="33.8" rx="3.5" fill="#C67A12" opacity="0.62" />
+  <text x="316.9" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">SEP</text>
+  <rect x="340.2" y="167.0" width="24" height="4.0" rx="3.5" fill="#C67A12" opacity="0.62" />
+  <text x="352.2" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">OCT</text>
+  <rect x="375.6" y="164.2" width="24" height="6.8" rx="3.5" fill="#C67A12" opacity="0.62" />
+  <text x="387.6" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">NOV</text>
+  <rect x="411.0" y="164.2" width="24" height="6.8" rx="3.5" fill="#C67A12" opacity="0.62" />
+  <text x="423.0" y="185" text-anchor="middle" class="mono" font-size="8" fill="#8A877D">DEC</text>
+
+  <!-- RIGHT CARD: Language Mix + Repos -->
+  <g clip-path="url(#clip-tel-r-light)">
+    <rect x="471" y="1" width="428" height="200" rx="14" fill="#FAF9F5" />
+    <rect x="471" y="1" width="428" height="200" fill="url(#tel-sky-light)" />
+  </g>
+  <rect x="471" y="1" width="428" height="200" rx="14" stroke="#E2DFD7" stroke-width="1" />
+    <text x="493" y="29" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.0" fill="#1F6FEB">LANGUAGE MIX // PUBLIC REPOS</text>
+  <text x="877" y="29" text-anchor="end" class="mono" font-size="9.5" fill="#8A877D">PUBLIC ORIGINAL REPOS</text>
+  <line x1="493" y1="41" x2="877" y2="41" stroke="#E8E5DC" stroke-width="1" />
+  <rect x="493" y="58" width="384" height="10" rx="5" fill="#3572A5" />
+  <rect x="493" y="82" width="186" height="24" rx="6" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="0.8" />
+  <circle cx="505" cy="94" r="3.8" fill="#3572A5" />
+  <text x="516" y="97.5" class="sans" font-size="11.5" font-weight="500" fill="#1A1A18">Python</text>
+  <text x="668" y="97.5" text-anchor="end" class="mono" font-size="10.5" fill="#8A877D">100%</text>
+  <rect x="493" y="114" width="186" height="24" rx="6" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="0.8" />
+  <text x="505" y="129.5" class="sans" font-size="11" font-weight="500" fill="#1A1A18">API-N1-Router</text>
+  <text x="667" y="129.5" text-anchor="end" class="mono" font-size="10" fill="#8A877D">6★</text>
+  <rect x="691" y="114" width="186" height="24" rx="6" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="0.8" />
+  <text x="703" y="129.5" class="sans" font-size="11" font-weight="500" fill="#1A1A18">APIKey-Manager</text>
+  <text x="865" y="129.5" text-anchor="end" class="mono" font-size="10" fill="#8A877D">0★</text>
+  <rect x="493" y="146" width="186" height="24" rx="6" fill="#F0EDE5" stroke="#E8E5DC" stroke-width="0.8" />
+  <text x="505" y="161.5" class="sans" font-size="11" font-weight="500" fill="#1A1A18">repo-update-monitoring</text>
+  <text x="667" y="161.5" text-anchor="end" class="mono" font-size="10" fill="#8A877D">0★</text>
+  <text x="493" y="185" class="mono" font-size="9" fill="#8A877D">3 OF 3 ORIGINAL REPOS ARE PYTHON</text>
+  <text x="877" y="185" text-anchor="end" class="mono" font-size="9" fill="#8A877D">SYNCED 2026-12-19</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="443" height="168" viewBox="0 0 443 168" fill="none" role="img" aria-label="APIKey-Manager — Windows 桌面端 API Key 配置管理器：多供应商卡片 · 多 Key · 一键复制。">
+  <defs>
+    <radialGradient id="glow-apikey-manager-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(415 18) rotate(145) scale(170 110)">
+      <stop offset="0%" stop-color="#C67A12" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#C67A12" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-apikey-manager-light"><rect x="1" y="1" width="441" height="166" rx="14" /></clipPath>
+    <style>
+  .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+</style>
+  </defs>
+
+  <g clip-path="url(#clip-apikey-manager-light)">
+    <rect x="1" y="1" width="441" height="166" rx="14" fill="#FAF9F5" />
+    <rect x="1" y="1" width="441" height="166" fill="url(#glow-apikey-manager-light)" />
+  </g>
+  <rect x="1" y="1" width="441" height="166" rx="14" stroke="#E2DFD7" stroke-width="1" />
+
+  <rect x="20" y="18" width="34" height="34" rx="9" fill="#F0EDE5" stroke="#E2DFD7" stroke-width="1" />
+  <g transform="translate(28, 26)">
+          <circle cx="5" cy="12" r="3.2" stroke="#C67A12" stroke-width="1.6" fill="none" />
+          <path d="M7.5 9.5 L15 2" stroke="#C67A12" stroke-width="1.6" fill="none" stroke-linecap="round" />
+          <path d="M11.5 6 L13.8 8.2" stroke="#C67A12" stroke-width="1.6" fill="none" stroke-linecap="round" />
+          <path d="M13.8 3.7 L16 5.9" stroke="#C67A12" stroke-width="1.6" fill="none" stroke-linecap="round" />
+  </g>
+
+  <text x="66" y="31" class="mono" font-size="9.5" font-weight="600" letter-spacing="1.0" fill="#C67A12">DESKTOP · WINDOWS</text>
+  <text x="66" y="50" class="sans" font-size="16.5" font-weight="700" letter-spacing="-0.2" fill="#1A1A18">APIKey-Manager</text>
+
+  <g transform="translate(411, 22)" stroke="#8A877D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2 10 L10 2" />
+    <path d="M4.5 2 H10 V7.5" />
+  </g>
+
+  <text x="20" y="83" class="sans" font-size="12.5" fill="#7A7870">Windows 桌面端 API Key 配置管理器：</text>
+  <text x="20" y="103" class="sans" font-size="12.5" fill="#7A7870">多供应商卡片 · 多 Key · 一键复制。</text>
+
+  <line x1="20" y1="125" x2="423" y2="125" stroke="#E8E5DC" stroke-width="1" />
+  <circle cx="25" cy="146" r="4" fill="#3572A5" />
+  <text x="36" y="149.5" class="mono" font-size="11"><tspan font-weight="600" fill="#1A1A18">Python</tspan><tspan fill="#8A877D"> · pywebview</tspan></text>
+  <text x="423" y="149.5" text-anchor="end" class="mono" font-size="10.5" fill="#8A877D">单文件 exe</text>
+</svg>
